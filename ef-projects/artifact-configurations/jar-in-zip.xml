@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <jar-file path="*.jar" max-matches="unbounded"> 
+      <jar-sign /> 
+    </jar-file>
+  </zip-file>
+</artifact-configuration>

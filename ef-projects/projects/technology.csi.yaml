@@ -1,0 +1,27 @@
+name: technology.csi
+repositories:
+  - https://github.com/eclipse-csi/codesign-tools.git
+trusted_build_systems:
+  - GitHub.com
+artifact_configurations:
+  exe-in-zip:
+    file: artifact-configurations/exe-in-zip.xml
+  jar-in-zip:
+    file: artifact-configurations/jar-in-zip.xml
+default_artifact_configuration: jar-in-zip
+ci_users:
+  technology.csi-bot:
+    signing_policies:
+      - release-signing
+      - test-signing
+      - apple-application-release
+      - apple-installer-release
+signing_policies:
+  release-signing:
+    extends: signing-policies/trusted-release.yaml
+  test-signing:
+    extends: signing-policies/trusted-test.yaml
+  apple-application-release:
+    extends: signing-policies/apple-application-release.yaml
+  apple-installer-release:
+    extends: signing-policies/apple-installer-release.yaml
