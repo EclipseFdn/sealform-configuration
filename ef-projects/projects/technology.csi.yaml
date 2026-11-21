@@ -6,8 +6,12 @@ trusted_build_systems:
 artifact_configurations:
   exe-in-zip:
     file: artifact-configurations/exe-in-zip.xml
+  pe-file:
+    file: artifact-configurations/pe-file.xml
   jar-in-zip:
     file: artifact-configurations/jar-in-zip.xml
+  jar-file:
+    file: artifact-configurations/jar-file.xml
 default_artifact_configuration: jar-in-zip
 ci_users:
   technology.csi-bot:
