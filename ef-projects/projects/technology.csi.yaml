@@ -1,6 +1,7 @@
 name: technology.csi
 repositories:
   - https://github.com/eclipse-csi/codesign-tools.git
+  - https://github.com/eclipse-csi/codesign-action.git
 trusted_build_systems:
   - GitHub.com
 artifact_configurations:
