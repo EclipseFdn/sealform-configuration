@@ -21,6 +21,7 @@ ci_users:
     signing_policies:
       - release-signing
       - test-signing
+      - untrusted-test-signing
       - apple-application-release
       - apple-installer-release
 signing_policies:
@@ -28,6 +29,8 @@ signing_policies:
     extends: signing-policies/trusted-release.yaml
   test-signing:
     extends: signing-policies/trusted-test.yaml
+  untrusted-test-signing:
+    extends: signing-policies/untrusted-test.yaml
   apple-application-release:
     extends: signing-policies/apple-application-release.yaml
   apple-installer-release:
