@@ -5,6 +5,8 @@ repositories:
 trusted_build_systems:
   - GitHub.com
 artifact_configurations:
+  hash-sign:
+    file: artifact-configurations/hash-sign.xml
   exe-in-zip:
     file: artifact-configurations/exe-in-zip.xml
   pe-file:
@@ -13,7 +15,7 @@ artifact_configurations:
     file: artifact-configurations/jar-in-zip.xml
   jar-file:
     file: artifact-configurations/jar-file.xml
-default_artifact_configuration: jar-in-zip
+default_artifact_configuration: hash-sign
 ci_users:
   technology.csi-bot:
     signing_policies:
